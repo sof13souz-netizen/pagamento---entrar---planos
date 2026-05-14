@@ -1,0 +1,297 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Montserrat, Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    list-style: none;
+}
+
+:root{
+    --cor-principal: #ff0004;
+    --cor-secundaria: #ff7a00;
+    --branco: #ffffff;
+    --preto: #000000;
+    --cinza: #666666;
+    --fundo: #f1efe6;
+}
+
+body{
+    background-color: var(--fundo);
+}
+
+
+header{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 70px;
+    background-color: var(--cor-principal);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+header h2{
+    color: white;
+    font-style: italic;
+    font-weight: 900;
+}
+
+header nav{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+header nav a{
+    color: white;
+    font-weight: bold;
+}
+
+.botao{
+    background-color: white;
+    color: var(--cor-principal);
+
+    padding: 6px 10px;
+
+    border-radius: 10px;
+}
+
+
+.pagamento{
+    padding: 120px 40px 40px;
+}
+
+.titulo-pagamento{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.titulo-pagamento h1{
+    background-color: var(--cor-principal);
+    color: white;
+    padding: 15px 40px;
+    border-radius: 20px;
+}
+
+.conteudo-pagamento{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+
+.titulo-plano{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.titulo-plano h2{
+    background-color: var(--cor-principal);
+    color: white;
+    padding: 10px 25px;
+    border-radius: 15px;
+}
+
+.card-plano{
+    width: 320px;
+    background-color: white;
+    border: 2px solid var(--cor-principal);
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.topo-card{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topo-card h3{
+    color: var(--cor-secundaria);
+    font-size: 28px;
+}
+
+.topo-card p{
+    color: var(--cinza);
+    font-size: 12px;
+}
+
+.topo-card img{
+    width: 35px;
+}
+
+.card-plano h1{
+    margin: 25px 0;
+}
+
+.card-plano h1 span{
+    font-size: 15px;
+}
+
+.card-plano ul{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.card-plano li{
+    font-size: 14px;
+}
+
+
+.formulario-pagamento{
+    width: 500px;
+    background-color: #ece9df;
+    border: 2px solid #999;
+    padding: 20px;
+}
+
+.formulario-pagamento h3{
+    margin-bottom: 15px;
+}
+
+.formas-pagamento{
+    display: flex;
+    gap: 15px;
+
+    margin-bottom: 20px;
+}
+
+.formas-pagamento button{
+    padding: 10px 15px;
+    border-radius: 20px;
+    border: 1px solid #777;
+    cursor: pointer;
+}
+
+.formas-pagamento .ativo{
+    background-color: var(--cor-principal);
+    color: white;
+    border: none;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+}
+
+form label{
+    margin-bottom: 5px;
+    margin-top: 10px;
+}
+
+form input,
+form select{
+    height: 35px;
+    border-radius: 20px;
+    border: 1px solid #999;
+    padding-left: 10px;
+}
+
+.linha{
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.linha div{
+    display: flex;
+    flex-direction: column;
+}
+
+.resumo{
+    border: 1px solid #999;
+    margin-top: 20px;
+    padding: 15px;
+}
+
+.linha-resumo{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.total{
+    color: #27ae60;
+}
+
+.seguro{
+    text-align: center;
+    margin-top: 15px;
+    color: #888;
+    font-size: 14px;
+}
+
+.confirmar{
+    width: 100%;
+    height: 50px;
+    margin-top: 20px;
+    background-color: var(--cor-principal);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+.beneficios{
+    width: 100%;
+    background-color: #f8f6f0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 30px;
+}
+
+.beneficio{
+    width: 250px;
+    display: flex;
+    gap: 15px;
+}
+
+.beneficio img{
+    width: 45px;
+    height: 45px;
+}
+
+.beneficio h4{
+    margin-bottom: 8px;
+}
+
+.beneficio p{
+    color: #666;
+    font-size: 13px;
+}
+footer{
+    width: 100%;
+    height: 70px;
+    background-color: var(--cor-principal);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+footer p{
+    color: white;
+}
+
+.icones{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.icones p{
+    font-weight: bold;
+}
+
+.icones img{
+    width: 28px;
+}
